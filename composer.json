@@ -1,0 +1,18 @@
+{
+  "name": "kobitworks/kw-faceid",
+  "description": "Pure-PHP face recognition (LBPH) with optional 128\u2013512D embeddings via Random Projection. No Python required.",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "KwFaceID\\": "src/KwFaceID/"
+    }
+  },
+  "require": {
+    "ext-gd": "*",
+    "ext-pdo": "*",
+    "ext-pdo_sqlite": "*"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
